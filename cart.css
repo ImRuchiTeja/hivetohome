@@ -1,0 +1,105 @@
+:root{
+	--beige: #f6e7d6;
+	--heading-bg: #f3e3cc;
+	--accent: #0b76c6;
+	--muted: #6f5b4a;
+	--panel: #dedede;
+	--container: 1100px;
+}
+
+/* page base */
+body{background:var(--beige);font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,Arial;color:#111;margin:0}
+.cart-page{max-width:var(--container);margin:0 auto;padding:0 20px 48px}
+
+/* hero / banner */
+.cart-hero{
+	height:220px;
+	background-image: url('assets/bee-hero.jpg'); /* put hero image at assets/bee-hero.jpg */
+	background-size:cover;
+	background-position:center;
+	border:4px solid var(--accent);
+	border-radius:4px;
+	display:flex;
+	align-items:center;
+	justify-content:center;
+	margin:22px 0;
+	box-shadow: inset 0 -40px 80px rgba(0,0,0,0.18);
+}
+.cart-hero .hero-inner h1{
+	color:#fff;
+	font-family:'Playfair Display',serif;
+	font-size:48px;
+	letter-spacing:1px;
+	margin:0;
+	text-transform:uppercase;
+	text-shadow:0 6px 18px rgba(0,0,0,0.45);
+}
+
+/* headings band */
+.cart-area{margin-top:18px}
+.cart-headings{
+	display:grid;
+	grid-template-columns: 1fr 180px 140px 180px;
+	gap:18px;
+	align-items:center;
+	background:var(--heading-bg);
+	padding:22px 18px;
+	border-radius:4px;
+	font-weight:800;
+	text-transform:uppercase;
+	letter-spacing:0.6px;
+	color:#111;
+	margin-bottom:18px;
+}
+.cart-headings .col{display:flex;align-items:center;justify-content:center}
+
+/* placeholder / result row */
+.cart-placeholder-row{
+	padding:12px 4px 40px;
+}
+.placeholder-bar{
+	height:56px;
+	background:var(--panel);
+	border-radius:4px;
+	box-shadow:inset 0 0 0 1px rgba(0,0,0,0.03);
+	width:100%;
+}
+
+/* Cart totals block (large grey rectangle + checkout button) */
+.cart-totals{max-width:1100px;margin:18px auto 40px;padding:0 20px}
+.totals-heading{font-weight:800;margin:6px 0 12px;color:#111}
+.totals-rect{
+	background:#dadada;
+	height:100px; /* large rectangle as in screenshot */
+	border-radius:3px;
+	box-shadow:inset 0 0 0 1px rgba(0,0,0,0.02);
+	margin-bottom:18px;
+}
+
+/* actions row: checkout button aligned left with spacing */
+.totals-actions{display:flex;align-items:center;gap:18px}
+.checkout-btn{
+	background:#000;color:#fff;padding:10px 18px;border-radius:6px;border:none;cursor:pointer;font-weight:700;
+	box-shadow:none;
+}
+
+/* Footer band styling to match screenshot */
+.site-footer{background:#e7c887;padding:28px 0;margin-top:28px;border-top:1px solid rgba(0,0,0,0.03)}
+.footer-inner{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;gap:20px;align-items:flex-start;justify-content:space-between}
+.footer-inner .footer-col{min-width:150px}
+
+/* small screens — stack into a single column and hide headings */
+@media (max-width:900px){
+	.cart-headings{display:none}
+	.cart-placeholder-row{padding:12px}
+}
+
+/* Responsive: stack totals/actions on small screens */
+@media (max-width:820px){
+	.totals-rect{height:120px}
+	.totals-actions{flex-direction:column;align-items:flex-start}
+	.checkout-btn{width:100%}
+}
+
+/* accessibility: focus styles */
+a:focus,button:focus,input:focus{outline:3px solid rgba(11,118,198,0.14);outline-offset:3px;border-radius:4px}

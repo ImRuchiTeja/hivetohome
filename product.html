@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>Bee Fresh — Product</title>
+
+	<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+	<link rel="stylesheet" href="product.css">
+
+
+    <script src="https://kit.fontawesome.com/8972334080.js" crossorigin="anonymous"></script>
+</head>
+<body>
+	<a class="skip-link" href="#main">Skip to content</a>
+
+	<header class="topbar" role="banner">
+		<div class="logo">
+			
+			<div>
+				<img src="./assets/logo.png" style="height: 70px" alt="Bee Fresh logo">
+			</div>
+		</div>
+
+		<button id="navToggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mainNav">☰</button>
+
+		<nav id="mainNav" class="nav" aria-label="Main navigation">
+			<a href="index.html">Home</a>
+			<a href="index.html#shop">Shop</a>
+			<a href="#">About Us</a>
+			<a href="#">Contact Us</a>
+		</nav>
+
+		<div class="actions">
+			<button id="searchBtn" class="icon" title="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+			<button class="icon" title="Account"><i class="fa-regular fa-user"></i></button>
+			<button id="cartBtn" class="icon" aria-label="Cart" aria-live="polite">
+				<i class="fa-solid fa-cart-shopping"></i>
+			</button>
+		</div>
+	</header>
+
+	<main id="main" class="page">
+		<section class="product-wrap" aria-labelledby="product-title">
+			<!-- left: product image (script.js will replace .prod-img placeholders) -->
+			<div class="image-col">
+				<img class="prod-img" src="" alt="Product image placeholder" data-src="jar" />
+				<!-- fallback placeholder for browsers without JS -->
+				<noscript><div class="image-placeholder" role="img" aria-label="product image"></div></noscript>
+			</div>
+
+			<!-- right: product meta -->
+			<aside class="meta-col">
+				<h1 id="product-title" class="title">BEE WAX SOAP <button class="share" aria-label="Share product">⤴</button></h1>
+				<div class="price">Rs. 150.00</div>
+				<p class="desc">Handmade beeswax soap — gentle, moisturizing and scented with natural extracts. Suitable for daily use.</p>
+
+				<label for="qty" class="sr-only">Quantity</label>
+				<input id="qty" class="qty" type="number" min="1" value="1" />
+
+				<button class="btn add" data-sku="bee-soap-01">Add To Cart</button>
+
+				<div class="sizes" role="group" aria-label="Size options">
+					<button class="size-btn" type="button" aria-pressed="false">0.5 Kg</button>
+					<button class="size-btn" type="button" aria-pressed="false">1.0 Kg</button>
+				</div>
+
+				<ul class="meta-small">
+					<li><strong>Category:</strong> Natural Care</li>
+					<li><strong>Tags:</strong> beeswax, soap, handmade</li>
+				</ul>
+			</aside>
+		</section>
+
+		<section class="reviews" aria-labelledby="reviews-heading">
+			<h2 id="reviews-heading" class="section-title">REVIEWS</h2>
+			<div class="review-placeholder" role="region" aria-label="reviews placeholder">No reviews yet.</div>
+
+			<h3 class="section-title">LEAVE A REVIEW</h3>
+			<form class="leave-form" action="#" method="post" novalidate>
+				<label class="sr-only" for="reviewText">Write your review</label>
+				<textarea id="reviewText" name="review" placeholder="Write your review..." required></textarea>
+				<button type="submit" class="btn submit-review">Submit Review</button>
+			</form>
+		</section>
+
+		<section class="other-products" aria-labelledby="other-products-title">
+			<h2 id="other-products-title" class="section-title">OTHER PRODUCTS</h2>
+			<div class="other-grid" role="list">
+				<article class="other-card" role="listitem">
+					<img src="assets/jar.png" alt="Bee Wax Soap" class="other-img" />
+					<h4>Bee Wax Soap</h4>
+					<div class="price">Rs. 150.00</div>
+					<button class="add btn-pill" data-sku="bee-soap-02">ADD TO CART</button>
+				</article>
+
+				<article class="other-card" role="listitem">
+					<img src="assets/jar.png" alt="Pure Honey Jar" class="other-img" />
+					<h4>Pure Honey Jar</h4>
+					<div class="price">Rs. 350.00</div>
+					<button class="add btn-pill" data-sku="honey-jar-01">ADD TO CART</button>
+				</article>
+
+				<article class="other-card" role="listitem">
+					<img src="assets/jar.png" alt="Beeswax Lip Balm" class="other-img" />
+					<h4>Beeswax Lip Balm</h4>
+					<div class="price">Rs. 120.00</div>
+					<button class="add btn-pill" data-sku="lip-balm-01">ADD TO CART</button>
+				</article>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer" role="contentinfo">
+		<div class="footer-inner">
+			<div class="footer-col footer-brand">
+				<div class="brand-block">
+					
+					<div class="brand-text">
+						<img src="./assets/logo.png" style="height: 120px" alt="Bee Fresh logo">
+					</div>
+				</div>
+			</div>
+
+			<div class="footer-col">
+				<h4>Visit Our Store</h4>
+				<address class="visit">
+					1258/N, Shop No. 11-13, 2, Vasavi Colony,<br>
+					Trimurti Colony, Kothapet, Hyderabad,<br>
+					Telangana 500035
+				</address>
+			</div>
+
+			<div class="footer-col">
+				<h4>SHOP</h4>
+				<ul>
+					<li><a href="#">All Products</a></li>
+					<li><a href="#">Honey</a></li>
+					<li><a href="#">Soaps</a></li>
+					<li><a href="#">Lip Balm</a></li>
+					<li><a href="#">Jam</a></li>
+				</ul>
+			</div>
+
+			<div class="footer-col">
+				<h4>CONTACT US</h4>
+				<p>Ph: +91 6309 360 666</p>
+				<p>Email: <a href="mailto:beeshopproducts88@gmail.com">beeshopproducts88@gmail.com</a></p>
+			</div>
+		</div>
+
+		<div class="footer-bottom">
+			<div class="socials" aria-hidden="true">
+				<a class="social" href="#" aria-label="Instagram">Instagram</a>
+				<a class="social" href="#" aria-label="Facebook">Facebook</a>
+				<a class="social" href="#" aria-label="X">X</a>
+			</div>
+
+			<div class="copyright">© 2025 Bee Fresh Honey. All Rights Reserved.</div>
+		</div>
+	</footer>
+
+	<script src="script.js"></script>
+</body>
+</html>

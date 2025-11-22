@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>Bee Fresh — Natural Honey</title>
+
+	<!-- Google fonts -->
+
+	 <!-- Poppins Font -->
+	<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+	<!-- Inria Sans font -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inria+Sans:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap" rel="stylesheet">
+	<!-- Inria Serif font-->
+	 <link href="https://fonts.googleapis.com/css2?family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap" rel="stylesheet">
+	<!-- Inder font -->
+	 <link href="https://fonts.googleapis.com/css2?family=Inder&display=swap" rel="stylesheet">
+
+
+
+
+
+	<link rel="stylesheet" href="style.css">
+	<script src="https://kit.fontawesome.com/8972334080.js" crossorigin="anonymous"></script>
+<body>
+	<!-- Added: skip link for accessibility -->
+	<a class="skip-link" href="#shop">Skip to content</a>
+
+	<header class="topbar">
+		<div class="logo">
+			<div>
+				<img src="./assets/logo.png" style="height: 70px" alt="Bee Fresh logo">
+			</div>
+		</div>
+
+		<!-- Changed: add nav toggle for small screens -->
+		<button id="navToggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mainNav">☰</button>
+
+		<nav id="mainNav" class="nav" aria-label="Main navigation">
+			<a href="#">Home</a>
+			<a href="#">Shop</a>
+			<a href="#">About Us</a>
+			<a href="#">Contact Us</a>
+		</nav>
+
+		<div class="actions">
+			<div class="icon" title="Search"><i class="fa-solid fa-magnifying-glass"></i></div>
+			<div class="icon" title="Account"><i class="fa-regular fa-user"></i></div>
+			<button id="cartBtn" class="icon" aria-label="Cart" aria-live="polite">
+				<i class="fa-solid fa-cart-shopping"></i>
+			</button>
+		</div>
+	</header>
+
+
+	<main class="container">
+		<section class="hero">
+			<div class="hero-left">
+				<p class="lead">Fresh, Natural and Sweet</p>
+				<h1 class="mid-between">HONEY!</h1>
+				<p class="sub">Obtained directly from the nature, no additives added</p>
+				<a class="cta" href="#shop">SHOP NOW ➜</a>
+			</div>
+
+			<div class="hero-right" aria-hidden="true">
+				<!-- replaced inline SVG with image -->
+				<img class="jar" src="assets/jar.png" alt="Jar of honey with dipper" />
+			</div>
+		</section>
+
+		<h2 class="banner-heading">Watch how it's made...</h2>
+		<div class="banner" role="img" aria-label="promo banner placeholder">
+			<iframe width="1100" height="400"  src="https://www.youtube.com/embed/HapS9s87x2k?si=9djecMJYKD57-JOw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+		</div>
+
+		
+		<!-- BEST SELLERS -->
+		<h3 id="shop" class="section-title">BEST SELLERS</h3>
+		<section class="products" aria-label="Best sellers">
+			<article class="card">
+				<img src="./gallery/Gemini_Generated_Image_3rgmop3rgmop3rgm.png" width="300px;" alt="Bee Fresh jar" data-src="jar" class="prod-img" />
+				<h4>BEE WAX SOAP</h4>
+				<div class="price">Rs. 150.00</div>
+				<button class="add" data-sku="bee-soap-01">ADD TO CART</button>
+			</article>
+
+			<article class="card">
+				<img src="./gallery/Gemini_Generated_Image_5b0n3y5b0n3y5b0n.png" width="300px;" alt="Bee Fresh jar" data-src="jar" class="prod-img" />
+				<h4>PURE HONEY JAR</h4>
+				<div class="price">Rs. 350.00</div>
+				<button class="add" data-sku="honey-jar-01">ADD TO CART</button>
+			</article>
+
+			<article class="card">
+				<img src="./gallery/Gemini_Generated_Image_ndegqpndegqpndeg.png" width="300px;" alt="Bee Fresh jar" data-src="jar" class="prod-img" />
+				<h4>BEE WAX SOAP</h4>
+				<div class="price">Rs. 150.00</div>
+				<button class="add" data-sku="bee-soap-03">ADD TO CART</button>
+			</article>
+		</section>
+
+		
+		
+
+		<!-- full-bleed gallery (inner constrained placeholder) -->
+		 <h1 class="gallery-heading">Our Gallery</h1>
+		 <p class="gallery-text">We integrate innovative eco-friendly  practices throughout our operations from apiculture management to packing .</p>
+		<div class="gallery-full" aria-hidden="true">
+			<div class="gallery-placeholder" role="img" aria-label="gallery placeholder">
+				 <div class="carousel-wrapper">
+						<div class="carousel" aria-label="Image Carousel">
+						<button class="arrow left" aria-label="Previous slide" title="Previous">&#10094;</button>
+						<div class="carousel-images">
+							<!-- Add as many images as you like -->
+							<img src="./gallery/gallery-images/WhatsApp Image 2025-09-12 at 8.23.56 PM (1).jpeg" alt="Image 1">
+							<img src="./gallery/gallery-images/WhatsApp Image 2025-09-12 at 8.23.56 PM.jpeg" alt="Image 2">
+							<img src="./gallery/gallery-images/WhatsApp Image 2025-09-12 at 8.23.57 PM (1).jpeg" alt="Image 3">
+							<img src="./gallery/gallery-images/WhatsApp Image 2025-09-12 at 8.23.57 PM (2).jpeg" alt="Image 4">
+						</div>
+						<button class="arrow right" aria-label="Next slide" title="Next">&#10095;</button>
+						<div class="dots" aria-label="Slide navigation"></div>
+						</div>
+					</div>
+			</div>
+		</div>
+
+		<!-- TYPES OF HONEY -->
+		<h3 class="section-title">TYPES OF HONEY</h3>
+		<div class="types" aria-label="Types of honey">
+			<div class="type-card" role="img" aria-label="Type placeholder 1"> <img width="250px;" src="./assets/multi-floral-honey-type.png"  alt=""></div>
+			<div class="type-card" role="img" aria-label="Type placeholder 2"><img src="./assets/tulasi-honey-type.png"  alt=""></div>
+			<div class="type-card" role="img" aria-label="Type placeholder 3"><img src="./assets/ajwain-honey-type.png"  alt=""></div>
+			<div class="type-card" role="img" aria-label="Type placeholder 4"><img src="./assets/sunflower-honey-type.png"  alt=""></div>
+	</div>
+
+		<!-- BEST SELLERS -->
+		<h3 id="shop" class="section-title">BEST SELLERS</h3>
+		<section class="products" aria-label="Best sellers">
+			<article class="card">
+				<img src="./gallery/Gemini_Generated_Image_3rgmop3rgmop3rgm.png" width="300px;" alt="Bee Fresh jar" data-src="jar" class="prod-img" />
+				<h4>BEE WAX SOAP</h4>
+				<div class="price">Rs. 150.00</div>
+				<button class="add" data-sku="bee-soap-01">ADD TO CART</button>
+			</article>
+
+			<article class="card">
+				<img src="./gallery/Gemini_Generated_Image_5b0n3y5b0n3y5b0n.png" width="300px;" alt="Bee Fresh jar" data-src="jar" class="prod-img" />
+				<h4>PURE HONEY JAR</h4>
+				<div class="price">Rs. 350.00</div>
+				<button class="add" data-sku="honey-jar-01">ADD TO CART</button>
+			</article>
+
+			<article class="card">
+				<img src="./gallery/Gemini_Generated_Image_ndegqpndegqpndeg.png" width="300px;" alt="Bee Fresh jar" data-src="jar" class="prod-img" />
+				<h4>BEE WAX SOAP</h4>
+				<div class="price">Rs. 150.00</div>
+				<button class="add" data-sku="bee-soap-03">ADD TO CART</button>
+			</article>
+		</section>
+
+		<!-- detailed footer -->
+		<footer class="site-footer" role="contentinfo">
+			<div class="footer-inner">
+				<div class="footer-col footer-brand">
+					<div class="brand-block">
+						
+						<div class="brand-text">
+							<img src="./assets/logo.png" style="height: 120px" alt="Bee Fresh logo">
+						</div>
+					</div>
+
+					<div class="visit">
+						<h4>Visit Our Store</h4>
+						<address>
+							1259/A, Shop No.11,12, Vanasai Colony,<br>
+							Tirumalgiri Colony, Korlag, Hyderabad,<br>
+							Telangana 500062
+						</address>
+					</div>
+				</div>
+
+				<div class="footer-col">
+					<h4>SHOP</h4>
+					<ul>
+						<li><a href="#">All Products</a></li>
+						<li><a href="#">Honey</a></li>
+						<li><a href="#">Soaps</a></li>
+						<li><a href="#">Lip Balm</a></li>
+						<li><a href="#">Jam</a></li>
+						<li><a href="#">Apiculture</a></li>
+					</ul>
+				</div>
+
+				<div class="footer-col">
+					<h4>QUICK LINKS</h4>
+					<ul>
+						<li><a href="#">Shipping Policy</a></li>
+						<li><a href="#">Terms and Conditions</a></li>
+						<li><a href="#">Privacy Policy</a></li>
+						<li><a href="#">Refund and Returns Policy</a></li>
+					</ul>
+				</div>
+
+				<div class="footer-col">
+					<h4>CONTACT US</h4>
+					<p>Ph: +91 6309 980 666</p>
+					<p>Email: <a href="mailto:beeshopproducts88@gmail.com">beeshopproducts88@gmail.com</a></p>
+				</div>
+			</div>
+
+			<div class="footer-bottom">
+				<div class="socials" aria-hidden="true">
+					<a class="social" href="#" aria-label="Instagram">Instagram</a>
+					<a class="social" href="#" aria-label="Facebook">Facebook</a>
+					<a class="social" href="#" aria-label="X">X</a>
+				</div>
+
+				<div class="copyright">
+					&copy; 2025, Bee Fresh Honey, All Rights Reserved.
+				</div>
+			</div>
+		</footer>
+	</main>
+
+	<script src="./script.js"></script>
+</body>
+</html>

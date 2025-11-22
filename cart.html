@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>Bee Fresh — Cart</title>
+
+	<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">    <!-- existing global styles -->
+	<link rel="stylesheet" href="cart.css">     <!-- page specific -->
+
+    <script src="https://kit.fontawesome.com/8972334080.js" crossorigin="anonymous"></script>
+</head>
+<body>
+	<!-- added: skip link for accessibility -->
+	<a class="skip-link" href="#main">Skip to content</a>
+
+	<!-- REPLACED HEADER: full topbar (logo, mobile toggle, nav, actions) -->
+	<header class="topbar">
+		<div class="logo">
+			
+			<div>
+				<img src="./assets/logo.png" style="height: 70px" alt="Bee Fresh logo">
+			</div>
+		</div>
+
+		<button id="navToggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mainNav">☰</button>
+
+		<nav id="mainNav" class="nav" aria-label="Main navigation">
+			<a href="index.html">Home</a>
+			<a href="index.html#shop">Shop</a>
+			<a href="#">About Us</a>
+			<a href="#">Contact Us</a>
+		</nav>
+
+		<div class="actions">
+			<button id="searchBtn" class="icon" title="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+			<button class="icon" title="Account"><i class="fa-regular fa-user"></i></button>
+			<button id="cartBtn" class="icon" aria-label="Cart" aria-live="polite">
+				<i class="fa-solid fa-cart-shopping"></i>
+			</button>
+		</div>
+	</header>
+
+	<main class="cart-page">
+		<!-- HERO / BANNER -->
+		<section class="cart-hero" role="banner" aria-label="Cart banner">
+			<div class="hero-inner">
+				<h1>CART</h1>
+			</div>
+		</section>
+
+		<!-- HEADINGS ROW -->
+		<section class="cart-area">
+			<div class="cart-headings">
+				<div class="col product">PRODUCT</div>
+				<div class="col price">PRICE</div>
+				<div class="col qty">QUANTITY</div>
+				<div class="col subtotal">SUBTOTAL</div>
+			</div>
+
+			<!-- LARGE RESULT / EMPTY PLACEHOLDER (replace with real rows) -->
+			<div class="cart-placeholder-row" role="status" aria-label="cart empty placeholder">
+				<div class="placeholder-bar"></div>
+			</div>
+
+			<!-- ADDED: Cart totals block (matches screenshot) -->
+			<section class="cart-totals">
+				<h2 class="totals-heading">CART TOTALS</h2>
+
+				<div class="totals-rect" role="region" aria-label="cart totals placeholder"></div>
+
+				<div class="totals-actions">
+					<button class="checkout-btn">Proceed to checkout</button>
+				</div>
+			</section>
+		</section>
+	</main>
+
+	<footer class="site-footer" role="contentinfo">
+		<div class="footer-inner">
+			<div class="footer-col footer-brand">
+				<div class="brand-block">
+					
+					<div class="brand-text">
+						<img src="./assets/logo.png" style="height: 120px" alt="Bee Fresh logo">
+					</div>
+				</div>
+			</div>
+
+			<div class="footer-col">
+				<h4>Visit Our Store</h4>
+				<address class="visit">
+					1258/N, Shop No. 11-13, 2, Vasavi Colony,<br>
+					Trimurti Colony, Kothapet, Hyderabad,<br>
+					Telangana 500035
+				</address>
+			</div>
+
+			<div class="footer-col">
+				<h4>SHOP</h4>
+				<ul>
+					<li><a href="#">All Products</a></li>
+					<li><a href="#">Honey</a></li>
+					<li><a href="#">Soaps</a></li>
+					<li><a href="#">Lip Balm</a></li>
+					<li><a href="#">Jam</a></li>
+					<li><a href="#">Apiculture</a></li>
+				</ul>
+			</div>
+
+			<div class="footer-col">
+				<h4>QUICK LINKS</h4>
+				<ul>
+					<li><a href="#">Shipping Policy</a></li>
+					<li><a href="#">Terms and Conditions</a></li>
+					<li><a href="#">Privacy Policy</a></li>
+					<li><a href="#">Refund and Returns Policy</a></li>
+				</ul>
+			</div>
+
+			<div class="footer-col">
+				<h4>CONTACT US</h4>
+				<p>Ph: +91 6309 360 666</p>
+				<p>Email: <a href="mailto:beeshopproducts88@gmail.com">beeshopproducts88@gmail.com</a></p>
+			</div>
+		</div>
+
+		<div class="footer-bottom">
+			<div class="footer-left">
+				<div class="socials" aria-hidden="true">
+					<a class="social" href="#" aria-label="Instagram">Instagram</a>
+					<a class="social" href="#" aria-label="Facebook">Facebook</a>
+					<a class="social" href="#" aria-label="X">X</a>
+				</div>
+			</div>
+
+			<div class="footer-center">
+				<div class="copyright">© 2025, Bee Fresh Honey. All Rights Reserved.</div>
+			</div>
+
+			<div class="footer-right"></div>
+		</div>
+	</footer>
+</body>
+</html>

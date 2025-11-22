@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>Bee Fresh — Login</title>
+
+	<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+	<link rel="stylesheet" href="login.css">
+
+    <script src="https://kit.fontawesome.com/8972334080.js" crossorigin="anonymous"></script>
+</head>
+<body>
+	<!-- ...existing site header pattern reused ... -->
+	<header class="topbar">
+		<div class="logo">
+			
+			<div>
+				<img src="./assets/logo.png" style="height: 70px" alt="Bee Fresh logo">
+			</div>
+		</div>
+
+		<nav class="nav" aria-label="Primary">
+			<a href="index.html">Home</a>
+			<a href="index.html#shop">Shop</a>
+			<a href="#">About Us</a>
+			<a href="#">Contact Us</a>
+		</nav>
+
+		<div class="actions">
+			<div class="icon" title="Search"><i class="fa-solid fa-magnifying-glass"></i></div>
+			<div class="icon" title="Account"><i class="fa-regular fa-user"></i></div>
+			<button id="cartBtn" class="icon" aria-label="Cart">
+				<i class="fa-solid fa-cart-shopping"></i>
+			</button>
+		</div>
+	</header>
+
+	<main>
+		<section class="login-hero" role="main" aria-labelledby="login-heading">
+			<div class="login-panel" role="region" aria-label="Login form">
+				<h1 id="login-heading">Login</h1>
+
+				<form class="login-form" action="#" method="post" novalidate>
+					<label class="sr-only" for="email">Email or username</label>
+					<input id="email" name="email" type="text" placeholder="Email or username" required />
+
+					<label class="sr-only" for="password">Password</label>
+					<input id="password" name="password" type="password" placeholder="Password" required />
+
+					<button type="submit" class="btn-sign">Sign in</button>
+
+					<a href="signup.html" class="create-link">Create account</a>
+				</form>
+			</div>
+		</section>
+
+		<!-- Reuse the site footer (same structure used on index.html) -->
+		<footer class="site-footer" role="contentinfo">
+			<div class="footer-inner">
+				<div class="footer-col footer-brand">
+					<div class="brand-block">
+						
+						<div class="brand-text">
+							<img src="./assets/logo.png" style="height: 120px" alt="Bee Fresh logo">
+						</div>
+					</div>
+
+					<div class="visit">
+						<h4>Visit Our Store</h4>
+						<address>
+							1259/A, Shop No.11,12, Vasavi Colony,<br>
+							Tirumalgiri Colony, Korlag, Hyderabad,<br>
+							Telangana 500062
+						</address>
+					</div>
+				</div>
+
+				<div class="footer-col">
+					<h4>SHOP</h4>
+					<ul>
+						<li><a href="#">All Products</a></li>
+						<li><a href="#">Honey</a></li>
+						<li><a href="#">Soaps</a></li>
+						<li><a href="#">Lip Balm</a></li>
+						<li><a href="#">Jam</a></li>
+						<li><a href="#">Apiculture</a></li>
+					</ul>
+				</div>
+
+				<div class="footer-col">
+					<h4>QUICK LINKS</h4>
+					<ul>
+						<li><a href="#">Shipping Policy</a></li>
+						<li><a href="#">Terms and Conditions</a></li>
+						<li><a href="#">Privacy Policy</a></li>
+						<li><a href="#">Refund and Returns Policy</a></li>
+					</ul>
+				</div>
+
+				<div class="footer-col">
+					<h4>CONTACT US</h4>
+					<p>Ph: +91 6309 980 666</p>
+					<p>Email: <a href="mailto:beeshopproducts88@gmail.com">beeshopproducts88@gmail.com</a></p>
+				</div>
+			</div>
+
+			<div class="footer-bottom">
+				<div class="socials" aria-hidden="true">
+					<a class="social" href="#" aria-label="Instagram">Instagram</a>
+					<a class="social" href="#" aria-label="Facebook">Facebook</a>
+					<a class="social" href="#" aria-label="X">X</a>
+				</div>
+
+				<div class="copyright">
+					&copy; 2025, Bee Fresh Honey, All Rights Reserved.
+				</div>
+			</div>
+		</footer>
+	</main>
+
+	<script src="script.js"></script>
+</body>
+</html>
